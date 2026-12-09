@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.2.115.0</Version>
+    <Author>alphaanto123</Author>
+    <Name>Immersify</Name>
+    <Punchline>Hold a key to walk instead of run, plus an optional action camera.</Punchline>
+    <Description>Hold a key to walk instead of run, plus an optional action camera.&#10;&#10;• Hold a key to walk (default Shift), or invert it so the key switches between walking and running, also during autorun&#10;• Double-tap the key to sprint&#10;• Never interferes while typing in chat, and optionally not when Ctrl or Alt is held&#10;• Action camera: the camera follows the mouse, with an adjustable crosshair and interaction icons on NPCs and objects. Toggle it with Caps Lock. Hold Alt to free the mouse. It pauses automatically in dialogs, cutscenes and menus&#10;• FPS limiter per situation: dialogs, cutscenes, combat, crafting, duties, GPose, housing and more&#10;• Any key or mouse side button can be assigned&#10;• German and English&#10;&#10;Commands: /immersify (settings), /immersify on|off|toggle, /immersify cam, /immersify fps on|off, /immersify layout</Description>
+    <Tags>walk;run;sprint;camera;action camera;immersion;fps;rp</Tags>
+    <RepositoryUrl>https://github.com/alphaanto123/justify-by-def</RepositoryUrl>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Shared\SharedUi\**\*.cs" Link="SharedUi\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

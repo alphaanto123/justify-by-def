@@ -1,0 +1,17 @@
+{
+  "Author": "alphaanto123",
+  "Name": "Immersify",
+  "Punchline": "Hold a key to walk instead of run, plus an optional action camera.",
+  "Description": "Hold a key to walk instead of run, plus an optional action camera.\n\n• Hold a key to walk (default Shift), or invert it so the key switches between walking and running, also during autorun\n• Double-tap the key to sprint\n• Never interferes while typing in chat, and optionally not when Ctrl or Alt is held\n• Action camera: the camera follows the mouse, with an adjustable crosshair and interaction icons on NPCs and objects. Toggle it with Caps Lock. Hold Alt to free the mouse. It pauses automatically in dialogs, cutscenes and menus\n• FPS limiter per situation: dialogs, cutscenes, combat, crafting, duties, GPose, housing and more\n• Any key or mouse side button can be assigned\n• German and English\n\nCommands: /immersify (settings), /immersify on|off|toggle, /immersify cam, /immersify fps on|off, /immersify layout",
+  "Tags": [
+    "walk",
+    "run",
+    "sprint",
+    "camera",
+    "action camera",
+    "immersion",
+    "fps",
+    "rp"
+  ],
+  "RepoUrl": "https://github.com/alphaanto123/justify-by-def"
+}

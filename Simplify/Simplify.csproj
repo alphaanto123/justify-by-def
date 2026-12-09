@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.1.206.0</Version>
+    <Author>alphaanto123</Author>
+    <Name>Simplify</Name>
+    <Punchline>A modular UI toolkit: build your own interface from custom components.</Punchline>
+    <Description>Simplify is a UI construction kit: build your own interface from custom components, all in one consistent modern design.&#10;&#10;Custom HUD components&#10;• Hotbars: classic (12×1 to 1×12) or combined with HP/MP, limit break and EXP, with press flash and proc highlight&#10;• Vitals as bars or ring, with shield, damage trail and low-HP warning&#10;• Experience bar with level and rested bonus&#10;• Target, focus target and target-of-target, cast bar, party list and enemy list&#10;• Status effects, main menu bar, quest list and chat with channel tabs and colours&#10;&#10;Replaced and enhanced windows&#10;• Character with gear, item level and attributes, armoury chest with upgrade hints, inventory, saddlebag, currencies and key items, all searchable&#10;• Journal with rewards, plus quest accept and complete windows&#10;• Collections: mounts, minions, emotes, facewear, orchestrion, fashion accessories, curiosities&#10;• Logs: achievements, recipes, gathering, fish guide, sightseeing, aether currents, blue magic&#10;• Social and more: friends, free company, linkshells, blacklist, timers, actions&#10;• Yes/no and number dialogs in the same style&#10;• Each window can stay original, be replaced, or be hidden&#10;&#10;Map, minimap and compass&#10;• Zoomable world map with colour themes, frames and place-name styles&#10;• Minimap (round or square) and a compass bar with quest and target markers&#10;• Hover preview cards for quests, markers and status effects&#10;• Height arrows for targets above or below you&#10;• Route display to a marked target: uses vnavmesh if installed, otherwise an approximate path across the map. It only shows the way and never moves your character&#10;&#10;Design and layout&#10;• One shared layout editor: move, resize, grid, snapping, lock and docking of components&#10;• Saved layouts and presets&#10;• Colours, gradients, sizes and fonts, set globally or per component&#10;• Smooth animations for every interaction&#10;• Full gamepad navigation in all windows&#10;• Custom hotkeys&#10;• German and English&#10;&#10;Commands: /simplify (settings), /simplify layout, /simplify map, /simplify minimap, /simplify compass, /simplify journal, /simplify on|off</Description>
+    <Tags>ui;hud;hotbar;map;minimap;compass;chat;inventory;journal;layout</Tags>
+    <RepositoryUrl>https://github.com/alphaanto123/justify-by-def</RepositoryUrl>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Shared\SharedUi\**\*.cs" Link="SharedUi\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

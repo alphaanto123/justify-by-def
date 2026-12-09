@@ -1,0 +1,19 @@
+{
+  "Author": "alphaanto123",
+  "Name": "Simplify",
+  "Punchline": "A modular UI toolkit: build your own interface from custom components.",
+  "Description": "Simplify is a UI construction kit: build your own interface from custom components, all in one consistent modern design.\n\nCustom HUD components\n• Hotbars: classic (12×1 to 1×12) or combined with HP/MP, limit break and EXP, with press flash and proc highlight\n• Vitals as bars or ring, with shield, damage trail and low-HP warning\n• Experience bar with level and rested bonus\n• Target, focus target and target-of-target, cast bar, party list and enemy list\n• Status effects, main menu bar, quest list and chat with channel tabs and colours\n\nReplaced and enhanced windows\n• Character with gear, item level and attributes, armoury chest with upgrade hints, inventory, saddlebag, currencies and key items, all searchable\n• Journal with rewards, plus quest accept and complete windows\n• Collections: mounts, minions, emotes, facewear, orchestrion, fashion accessories, curiosities\n• Logs: achievements, recipes, gathering, fish guide, sightseeing, aether currents, blue magic\n• Social and more: friends, free company, linkshells, blacklist, timers, actions\n• Yes/no and number dialogs in the same style\n• Each window can stay original, be replaced, or be hidden\n\nMap, minimap and compass\n• Zoomable world map with colour themes, frames and place-name styles\n• Minimap (round or square) and a compass bar with quest and target markers\n• Hover preview cards for quests, markers and status effects\n• Height arrows for targets above or below you\n• Route display to a marked target: uses vnavmesh if installed, otherwise an approximate path across the map. It only shows the way and never moves your character\n\nDesign and layout\n• One shared layout editor: move, resize, grid, snapping, lock and docking of components\n• Saved layouts and presets\n• Colours, gradients, sizes and fonts, set globally or per component\n• Smooth animations for every interaction\n• Full gamepad navigation in all windows\n• Custom hotkeys\n• German and English\n\nCommands: /simplify (settings), /simplify layout, /simplify map, /simplify minimap, /simplify compass, /simplify journal, /simplify on|off",
+  "Tags": [
+    "ui",
+    "hud",
+    "hotbar",
+    "map",
+    "minimap",
+    "compass",
+    "chat",
+    "inventory",
+    "journal",
+    "layout"
+  ],
+  "RepoUrl": "https://github.com/alphaanto123/justify-by-def"
+}
